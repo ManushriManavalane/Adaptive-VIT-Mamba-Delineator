@@ -1,0 +1,77 @@
+{
+  "model_name": "ViT-Mamba Multicategory Baseline",
+  "checkpoint_path": "d:\\3rd sem mtech project\\Project Implementation\\checkpoints\\train_pipeline_all_categories.pt",
+  "epochs": 20,
+  "training_summary": {
+    "total_normal_training_samples": 1439,
+    "total_synthetic_training_samples": 1439,
+    "training_samples_per_category": {
+      "cable_gland": 223,
+      "dowel": 288,
+      "rope": 298,
+      "tire": 630
+    }
+  },
+  "overall_evaluation": {
+    "overall_test_samples": 451,
+    "overall_auroc": 0.7754378186654844
+  },
+  "category_results": {
+    "cable_gland": {
+      "category": "cable_gland",
+      "test_samples": 108,
+      "good_count": 21,
+      "defective_count": 87,
+      "auroc": 0.6830870279146141,
+      "accuracy": 0.7222222222222222,
+      "precision": 0.9014084507042254,
+      "recall": 0.735632183908046,
+      "f1": 0.810126582278481,
+      "threshold": 0.3312455415725708,
+      "normal_mean_score": 0.3667527124995277,
+      "defective_mean_score": 0.49424310456747295
+    },
+    "dowel": {
+      "category": "dowel",
+      "test_samples": 130,
+      "good_count": 26,
+      "defective_count": 104,
+      "auroc": 0.8779585798816568,
+      "accuracy": 0.8846153846153846,
+      "precision": 0.9320388349514563,
+      "recall": 0.9230769230769231,
+      "f1": 0.927536231884058,
+      "threshold": 0.22542892396450043,
+      "normal_mean_score": 0.23529197017733866,
+      "defective_mean_score": 0.5972612920002296
+    },
+    "rope": {
+      "category": "rope",
+      "test_samples": 101,
+      "good_count": 32,
+      "defective_count": 69,
+      "auroc": 0.9067028985507246,
+      "accuracy": 0.8712871287128713,
+      "precision": 0.9117647058823529,
+      "recall": 0.8985507246376812,
+      "f1": 0.9051094890510949,
+      "threshold": 0.17968784272670746,
+      "normal_mean_score": 0.15244060149416327,
+      "defective_mean_score": 0.5857099880990775
+    },
+    "tire": {
+      "category": "tire",
+      "test_samples": 112,
+      "good_count": 25,
+      "defective_count": 87,
+      "auroc": 0.5793103448275863,
+      "accuracy": 0.5446428571428571,
+      "precision": 0.8461538461538461,
+      "recall": 0.5057471264367817,
+      "f1": 0.6330935251798561,
+      "threshold": 0.27591291069984436,
+      "normal_mean_score": 0.27337160259485244,
+      "defective_mean_score": 0.3647386734855586
+    }
+  }
+}
